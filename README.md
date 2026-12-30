@@ -40,8 +40,8 @@ My name is Nova and I am a recent graduate of General Assembly's Software Engine
 [WAR](https://novamassey.github.io/WAR/) -->
 
 
-#### Connect with me on LinkedIn:
-[Nova Massey](https://www.linkedin.com/in/nova-massey)
+<!-- #### Connect with me on LinkedIn:
+[Nova Massey](https://www.linkedin.com/in/nova-massey) -->
 
 
 
